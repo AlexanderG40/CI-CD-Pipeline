@@ -1,0 +1,1 @@
+Since I used Python for my CI/CD pipeline, the only dependencies installed were pytest, which is a framework used to run many types of tests, such as unit testing
